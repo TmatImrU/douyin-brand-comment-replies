@@ -1,0 +1,9 @@
+input/
+output/
+data/
+*.local.json
+*.private.json
+.env
+.env.*
+*.log
+.DS_Store

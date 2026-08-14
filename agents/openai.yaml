@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音品牌评论回复"
+  short_description: "筛选品牌抖音评论并生成可供人工审核的四列回复清单"
+  default_prompt: "使用 $douyin-brand-comment-replies 处理已授权导出的抖音评论，筛除水评和风险内容后生成回复审核清单。"
